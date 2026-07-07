@@ -78,7 +78,7 @@ async def create_reminder(message: types.Message):
         try:
             minutes = int(time_input)
             delay_seconds = minutes * 60
-            await message.answer(f"⏳ Теймер запущено! Нагадування прийде через **{minutes} хв**.", parse_mode="Markdown")
+            await message.answer(f"⏳ Таймер запущено! Нагадування прийде через **{minutes} хв**.", parse_mode="Markdown")
         except ValueError:
             await message.answer("❌ Час має бути або числом (минуты), либо у форматі ГГ:ХХ.")
             return
